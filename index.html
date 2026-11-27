@@ -278,7 +278,7 @@ textarea:focus{outline:2px solid var(--accent)}
     <div class="center" style="padding:26px 0 18px">
       <div style="font-size:2.6rem">🎓</div>
       <h1>HSC Business Studies</h1>
-      <div class="muted">Section I Quiz Arena · 280 past HSC questions</div>
+      <div class="muted">Section I Quiz Arena · 300 past HSC questions</div>
     </div>
     <div class="card" id="loginStep1">
       <h2>Who's playing?</h2>
@@ -363,7 +363,7 @@ textarea:focus{outline:2px solid var(--accent)}
         <button class="btn preset" data-n="5">5</button>
         <button class="btn preset sel" data-n="10">10</button>
         <button class="btn preset" data-n="20">20</button>
-        <input type="number" id="customN" min="1" max="280" placeholder="Custom" aria-label="Custom number of questions" style="width:110px">
+        <input type="number" id="customN" min="1" max="300" placeholder="Custom" aria-label="Custom number of questions" style="width:110px">
       </div>
       <p class="muted" style="margin-top:8px" id="poolInfo"></p>
     </div>
@@ -1570,7 +1570,7 @@ function showSetup(mode){
       b.classList.add('sel'); sel.n = +b.dataset.n; $('customN').value = '';
     }));
     $('customN').addEventListener('input', () => {
-      const v = Math.max(1, Math.min(280, +$('customN').value || 0));
+      const v = Math.max(1, Math.min(300, +$('customN').value || 0));
       if (v) { sel.n = v; document.querySelectorAll('.preset').forEach(x => x.classList.remove('sel')); }
     });
     $('yearFrom').addEventListener('change', updatePool);
